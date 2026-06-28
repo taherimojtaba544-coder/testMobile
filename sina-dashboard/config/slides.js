@@ -1,0 +1,117 @@
+export default [
+  {
+    id: "1",
+    title: "مانده حساب ها",
+    img: require("./../assets/mande.png"),
+    nav: "MandeHesab",
+  },
+  {
+    id: "2",
+    title: "صورتحساب مشتری",
+    img: require("./../assets/bill.png"),
+    nav: "Invoice",
+  },
+  {
+    id: "3",
+    title: "فروش بازاریاب",
+    img: require("./../assets/catalog.png"),
+    nav: "BazaryabHeader",
+  },
+  {
+    id: "4",
+    title: "فاکتورهای مشتری",
+    img: require("./../assets/listFactor.png"),
+    nav: "Factors",
+  },
+  {
+    id: "5",
+    title: "چک های تایید نشده",
+    img: require("./../assets/cheque.png"),
+    nav: "ChequeBanafsh",
+  },
+  {
+    id: "6",
+    title: "برگشت از فروش",
+    img: require("./../assets/return.png"),
+    nav: "BargashtFroosh",
+  },
+  {
+    id: "7",
+    title: "موجودی کالا",
+    img: require("./../assets/mojodiKala.png"),
+    nav: "MojodiKala",
+  },
+  {
+    id: "8",
+    title: "کارتکس کالا",
+    img: require("./../assets/kartex.png"),
+    nav: "KartexKala",
+  },
+  {
+    id: "9",
+    title: "سفارش گیری",
+    img: require("./../assets/order.png"),
+    nav: "Order",
+  },
+  {
+    id: "10",
+    title: "لیست سفارش ها",
+    img: require("./../assets/shopping-list.png"),
+    nav: "OrdersList",
+  },
+  {
+    id: "12",
+    title: "بروزرسانی",
+    img: require("./../assets/system-update.png"),
+    nav: "UpdateSystem",
+  },
+  {
+    id: "13",
+    title: "ایجاد مشتری جدید",
+    img: require("./../assets/newCustomer.png"),
+    nav: "NewCustomer",
+  },
+  {
+    id: "14",
+    title: "گزارش سفارشات",
+    img: require("./../assets/orderReport.png"),
+    nav: "OrderServerReport",
+  },
+  {
+    id: "15",
+    title: "عملکرد بازاریاب",
+    img: require("./../assets/f2.png"),
+    nav: "VisitorPerformancce",
+  },
+  {
+    id: "16",
+    title: "هدف فروش",
+    img: require("./../assets/target.png"),
+    nav: "HadafFroosh",
+  },
+  {
+    id: "17",
+    title: "تایید سرپرست",
+    img: require("./../assets/sarparast.png"),
+    nav: "PanelSarparast",
+  },
+  {
+    id: "18",
+    title: "تایید مدیر فروش",
+    img: require("./../assets/modirfroosh.png"),
+    nav: "PanelModirFroosh",
+  },
+  // {
+  //   id: "18",
+  //   title: "مسیر بازاریاب",
+  //   img: require("./../assets/route.png"),
+  //   nav: "VisitorRoute",
+  // },
+
+  {
+    id: "19",
+    title: "اعلامیه چک برگشتی",
+    img: require("./../assets/icons8-bank-64.png"),
+    nav: "ElamieCheckBargashti",
+  },
+];

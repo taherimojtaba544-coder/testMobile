@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "sina-Narmella",
+    "slug": "sina-dashboard",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/sinalogo.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "splash": {
+      "backgroundColor": "#ffffff",
+      "resizeMode": "cover",
+      "image": null
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mojtaheri.sinanarmella"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/sinalogo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.FOREGROUND_SERVICE",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "REQUEST_INSTALL_PACKAGES",
+        "INSTALL_PACKAGES"
+      ],
+      "package": "com.mojtaheri.sinanarmella"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "645a60fb-b966-494c-aa73-e88891f81b41"
+      },
+      "plugins": [
+        [
+          "expo-location",
+          {
+            "locationAlwaysAndWhenInUsePermission": "Allow $(sina-Narmella) to use your location."
+          }
+        ]
+      ]
+    },
+    "owner": "mojtaheri"
+  }
+}
